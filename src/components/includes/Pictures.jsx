@@ -98,6 +98,14 @@ export const filtered = [
     `${websites}/filtered-spaces.jpeg`,
 ];
 
+export const aeroGauge = [
+    `${websites}/aerogauge-landing-page.png`,
+    `${websites}/aerogauge-speedometer.jpeg`,
+    `${websites}/aerogauge-journey.jpeg`,
+    `${websites}/aerogauge-map.jpeg`,
+    `${websites}/aerogauge-gps-signal.jpeg`,
+];
+
 export const graphics = [
     `${graphicsLink}/CEO-BC.png`,
     `${graphicsLink}/Azuri-Flyer.png`,

@@ -11,6 +11,7 @@ import {
 	yalla,
 	soarTask,
 	justCode,
+	aeroGauge,
 } from "../components/includes/Pictures";
 
 export const skills = [
@@ -310,6 +311,17 @@ export const skills = [
 ];
 
 export const websites = [
+	{
+		title: "AeroGauge",
+		type: "mobile app",
+		description:
+			"AeroGauge turns your phone into a GPS speedometer and journey tracker for flights, trains, boats and cars. It shows live ground speed, altitude and heading, and once you pick a destination it works out the distance left, progress and estimated arrival time, even in airplane mode. It features offline search across 5,000+ airports and 34,000 cities, 2D and 3D journey maps, a GPS signal view, weather at both ends of the trip, journey history and support for 12 languages. Available on Google Play, with iOS coming soon.",
+		languages:
+			"Flutter, Dart, Riverpod, Kotlin, Swift, SQLite, MapLibre, Firebase, Fastlane, React, TypeScript, Vite",
+		timeline: "1 week",
+		images: aeroGauge,
+		link: "https://kingeke.github.io/aerogauge-config/",
+	},
 	{
 		title: "JustCode",
 		type: "CLI + VSCode Extension",
